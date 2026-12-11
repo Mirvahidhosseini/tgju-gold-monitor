@@ -1,45 +1,50 @@
 {
-  "price_toman": 26282600,
-  "checked_at": "2026-12-10T11:41:04.449688+03:30",
+  "price_toman": 26339200,
+  "checked_at": "2026-12-11T05:24:21.407986+03:30",
   "iran_price_toman": 26255100,
   "world_gold_usd": 4190.899902,
   "daily": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "iran": {
-      "open": 26282600,
-      "high": 26282600,
-      "low": 26282600,
-      "last": 26282600
+      "open": 26339200,
+      "high": 26339200,
+      "low": 26339200,
+      "last": 26339200
     },
-    "world": {},
+    "world": {
+      "open": 3656.310059,
+      "high": 3656.310059,
+      "low": 3656.310059,
+      "last": 3656.310059
+    },
     "dollar": {
-      "open": 291090,
-      "high": 291090,
-      "low": 291090,
-      "last": 291090
+      "open": 291000,
+      "high": 291000,
+      "low": 291000,
+      "last": 291000
     }
   },
-  "iran_toman": 26282600,
-  "world_usd": 3776.850098,
-  "dollar_toman": 291090,
-  "last_checked": "2026-12-10T11:41:04.449688+03:30",
+  "iran_toman": 26339200,
+  "world_usd": 3656.310059,
+  "dollar_toman": 291000,
+  "last_checked": "2026-12-11T05:24:21.407986+03:30",
   "market_status": {
     "iran": {
-      "current_price": 26282600,
-      "last_attempt_at": "2026-12-10T11:41:04.449688+03:30",
-      "last_success_at": "2026-12-10T11:41:04.449688+03:30",
+      "current_price": 26339200,
+      "last_attempt_at": "2026-12-11T05:24:21.407986+03:30",
+      "last_success_at": "2026-12-11T05:24:21.407986+03:30",
       "error": null
     },
     "world": {
-      "current_price": null,
-      "last_attempt_at": "2026-12-10T11:41:04.449688+03:30",
-      "last_success_at": "2026-12-09T22:17:32.745639+03:30",
-      "error": "⚠️ خطا در دریافت طلای جهانی: 404 Client Error: Not Found for url: https://api.gold-api.com/price/XAU"
+      "current_price": 3656.310059,
+      "last_attempt_at": "2026-12-11T05:24:21.407986+03:30",
+      "last_success_at": "2026-12-11T05:24:21.407986+03:30",
+      "error": null
     },
     "dollar": {
-      "current_price": 291090,
-      "last_attempt_at": "2026-12-10T11:41:04.449688+03:30",
-      "last_success_at": "2026-12-10T11:41:04.449688+03:30",
+      "current_price": 291000,
+      "last_attempt_at": "2026-12-11T05:24:21.407986+03:30",
+      "last_success_at": "2026-12-11T05:24:21.407986+03:30",
       "error": null
     }
   }
