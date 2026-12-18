@@ -1,10 +1,10 @@
 {
   "price_toman": 25140800,
-  "checked_at": "2026-12-18T23:09:05.097811+03:30",
+  "checked_at": "2026-12-19T03:01:51.155566+03:30",
   "iran_price_toman": 26255100,
   "world_gold_usd": 4190.899902,
   "daily": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "iran": {
       "open": 25140800,
       "high": 25140800,
@@ -12,39 +12,39 @@
       "last": 25140800
     },
     "world": {
-      "open": 3694.850098,
-      "high": 3704.540039,
-      "low": 3654.51001,
-      "last": 3654.51001
+      "open": 3657.75,
+      "high": 3657.75,
+      "low": 3657.75,
+      "last": 3657.75
     },
     "dollar": {
-      "open": 285500,
+      "open": 286500,
       "high": 286500,
-      "low": 285500,
+      "low": 286500,
       "last": 286500
     }
   },
   "iran_toman": 25140800,
-  "world_usd": 3654.51001,
+  "world_usd": 3657.75,
   "dollar_toman": 286500,
-  "last_checked": "2026-12-18T23:09:05.097811+03:30",
+  "last_checked": "2026-12-19T03:01:51.155566+03:30",
   "market_status": {
     "iran": {
       "current_price": 25140800,
-      "last_attempt_at": "2026-12-18T23:09:05.097811+03:30",
-      "last_success_at": "2026-12-18T23:09:05.097811+03:30",
+      "last_attempt_at": "2026-12-19T03:01:51.155566+03:30",
+      "last_success_at": "2026-12-19T03:01:51.155566+03:30",
       "error": null
     },
     "world": {
-      "current_price": 3654.51001,
-      "last_attempt_at": "2026-12-18T23:09:05.097811+03:30",
-      "last_success_at": "2026-12-18T23:09:05.097811+03:30",
+      "current_price": 3657.75,
+      "last_attempt_at": "2026-12-19T03:01:51.155566+03:30",
+      "last_success_at": "2026-12-19T03:01:51.155566+03:30",
       "error": null
     },
     "dollar": {
       "current_price": 286500,
-      "last_attempt_at": "2026-12-18T23:09:05.097811+03:30",
-      "last_success_at": "2026-12-18T23:09:05.097811+03:30",
+      "last_attempt_at": "2026-12-19T03:01:51.155566+03:30",
+      "last_success_at": "2026-12-19T03:01:51.155566+03:30",
       "error": null
     }
   }
