@@ -1,6 +1,6 @@
 {
-  "price_toman": 25024700,
-  "checked_at": "2026-12-22T14:49:43.396211+03:30",
+  "price_toman": 25036900,
+  "checked_at": "2026-12-22T21:41:51.783490+03:30",
   "iran_price_toman": 26255100,
   "world_gold_usd": 4190.899902,
   "daily": {
@@ -9,42 +9,42 @@
       "open": 25184700,
       "high": 25184700,
       "low": 25024700,
-      "last": 25024700
+      "last": 25036900
     },
     "world": {
       "open": 3618.860107,
       "high": 3618.860107,
-      "low": 3594.389893,
-      "last": 3594.389893
+      "low": 3587.780029,
+      "last": 3587.780029
     },
     "dollar": {
       "open": 290090,
       "high": 290090,
       "low": 287500,
-      "last": 287500
+      "last": 289500
     }
   },
-  "iran_toman": 25024700,
-  "world_usd": 3594.389893,
-  "dollar_toman": 287500,
-  "last_checked": "2026-12-22T14:49:43.396211+03:30",
+  "iran_toman": 25036900,
+  "world_usd": 3587.780029,
+  "dollar_toman": 289500,
+  "last_checked": "2026-12-22T21:41:51.783490+03:30",
   "market_status": {
     "iran": {
-      "current_price": 25024700,
-      "last_attempt_at": "2026-12-22T14:49:43.396211+03:30",
-      "last_success_at": "2026-12-22T14:49:43.396211+03:30",
+      "current_price": 25036900,
+      "last_attempt_at": "2026-12-22T21:41:51.783490+03:30",
+      "last_success_at": "2026-12-22T21:41:51.783490+03:30",
       "error": null
     },
     "world": {
-      "current_price": 3594.389893,
-      "last_attempt_at": "2026-12-22T14:49:43.396211+03:30",
-      "last_success_at": "2026-12-22T14:49:43.396211+03:30",
+      "current_price": 3587.780029,
+      "last_attempt_at": "2026-12-22T21:41:51.783490+03:30",
+      "last_success_at": "2026-12-22T21:41:51.783490+03:30",
       "error": null
     },
     "dollar": {
-      "current_price": 287500,
-      "last_attempt_at": "2026-12-22T14:49:43.396211+03:30",
-      "last_success_at": "2026-12-22T14:49:43.396211+03:30",
+      "current_price": 289500,
+      "last_attempt_at": "2026-12-22T21:41:51.783490+03:30",
+      "last_success_at": "2026-12-22T21:41:51.783490+03:30",
       "error": null
     }
   }
