@@ -1,6 +1,6 @@
 {
-  "price_toman": 25184700,
-  "checked_at": "2026-12-22T07:17:55.846550+03:30",
+  "price_toman": 25024700,
+  "checked_at": "2026-12-22T14:49:43.396211+03:30",
   "iran_price_toman": 26255100,
   "world_gold_usd": 4190.899902,
   "daily": {
@@ -8,43 +8,43 @@
     "iran": {
       "open": 25184700,
       "high": 25184700,
-      "low": 25184700,
-      "last": 25184700
+      "low": 25024700,
+      "last": 25024700
     },
     "world": {
       "open": 3618.860107,
       "high": 3618.860107,
-      "low": 3614.290039,
-      "last": 3614.290039
+      "low": 3594.389893,
+      "last": 3594.389893
     },
     "dollar": {
       "open": 290090,
       "high": 290090,
-      "low": 290090,
-      "last": 290090
+      "low": 287500,
+      "last": 287500
     }
   },
-  "iran_toman": 25184700,
-  "world_usd": 3614.290039,
-  "dollar_toman": 290090,
-  "last_checked": "2026-12-22T07:17:55.846550+03:30",
+  "iran_toman": 25024700,
+  "world_usd": 3594.389893,
+  "dollar_toman": 287500,
+  "last_checked": "2026-12-22T14:49:43.396211+03:30",
   "market_status": {
     "iran": {
-      "current_price": 25184700,
-      "last_attempt_at": "2026-12-22T07:17:55.846550+03:30",
-      "last_success_at": "2026-12-22T07:17:55.846550+03:30",
+      "current_price": 25024700,
+      "last_attempt_at": "2026-12-22T14:49:43.396211+03:30",
+      "last_success_at": "2026-12-22T14:49:43.396211+03:30",
       "error": null
     },
     "world": {
-      "current_price": 3614.290039,
-      "last_attempt_at": "2026-12-22T07:17:55.846550+03:30",
-      "last_success_at": "2026-12-22T07:17:55.846550+03:30",
+      "current_price": 3594.389893,
+      "last_attempt_at": "2026-12-22T14:49:43.396211+03:30",
+      "last_success_at": "2026-12-22T14:49:43.396211+03:30",
       "error": null
     },
     "dollar": {
-      "current_price": 290090,
-      "last_attempt_at": "2026-12-22T07:17:55.846550+03:30",
-      "last_success_at": "2026-12-22T07:17:55.846550+03:30",
+      "current_price": 287500,
+      "last_attempt_at": "2026-12-22T14:49:43.396211+03:30",
+      "last_success_at": "2026-12-22T14:49:43.396211+03:30",
       "error": null
     }
   }
