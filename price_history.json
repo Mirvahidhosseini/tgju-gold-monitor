@@ -1498,5 +1498,11 @@
     "iran_toman": 25036900,
     "world_usd": 3631.5,
     "dollar_toman": 289500
+  },
+  {
+    "timestamp": "2026-12-24T14:21:00.503409+03:30",
+    "iran_toman": 24965400,
+    "world_usd": 3645.969971,
+    "dollar_toman": 289500
   }
 ]
