@@ -1,6 +1,6 @@
 {
-  "price_toman": 24944100,
-  "checked_at": "2026-12-26T12:28:58.127396+03:30",
+  "price_toman": 24660200,
+  "checked_at": "2026-12-26T19:07:52.017361+03:30",
   "iran_price_toman": 26255100,
   "world_gold_usd": 4190.899902,
   "daily": {
@@ -8,8 +8,8 @@
     "iran": {
       "open": 24931400,
       "high": 24944100,
-      "low": 24931400,
-      "last": 24944100
+      "low": 24660200,
+      "last": 24660200
     },
     "world": {
       "open": 3636.98999,
@@ -20,31 +20,31 @@
     "dollar": {
       "open": 289710,
       "high": 289710,
-      "low": 289000,
-      "last": 289000
+      "low": 286370,
+      "last": 286370
     }
   },
-  "iran_toman": 24944100,
+  "iran_toman": 24660200,
   "world_usd": 3636.98999,
-  "dollar_toman": 289000,
-  "last_checked": "2026-12-26T12:28:58.127396+03:30",
+  "dollar_toman": 286370,
+  "last_checked": "2026-12-26T19:07:52.017361+03:30",
   "market_status": {
     "iran": {
-      "current_price": 24944100,
-      "last_attempt_at": "2026-12-26T12:28:58.127396+03:30",
-      "last_success_at": "2026-12-26T12:28:58.127396+03:30",
+      "current_price": 24660200,
+      "last_attempt_at": "2026-12-26T19:07:52.017361+03:30",
+      "last_success_at": "2026-12-26T19:07:52.017361+03:30",
       "error": null
     },
     "world": {
       "current_price": 3636.98999,
-      "last_attempt_at": "2026-12-26T12:28:58.127396+03:30",
-      "last_success_at": "2026-12-26T12:28:58.127396+03:30",
+      "last_attempt_at": "2026-12-26T19:07:52.017361+03:30",
+      "last_success_at": "2026-12-26T19:07:52.017361+03:30",
       "error": null
     },
     "dollar": {
-      "current_price": 289000,
-      "last_attempt_at": "2026-12-26T12:28:58.127396+03:30",
-      "last_success_at": "2026-12-26T12:28:58.127396+03:30",
+      "current_price": 286370,
+      "last_attempt_at": "2026-12-26T19:07:52.017361+03:30",
+      "last_success_at": "2026-12-26T19:07:52.017361+03:30",
       "error": null
     }
   }
