@@ -1,50 +1,50 @@
 {
-  "price_toman": 25279800,
-  "checked_at": "2026-12-30T18:29:40.055322+03:30",
+  "price_toman": 25258800,
+  "checked_at": "2026-12-31T00:42:45.167180+03:30",
   "iran_price_toman": 26255100,
   "world_gold_usd": 4190.899902,
   "daily": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "iran": {
-      "open": 25212400,
-      "high": 25279800,
-      "low": 25212400,
-      "last": 25279800
+      "open": 25258800,
+      "high": 25258800,
+      "low": 25258800,
+      "last": 25258800
     },
     "world": {
-      "open": 3544.27002,
-      "high": 3566.969971,
-      "low": 3544.27002,
-      "last": 3553.850098
+      "open": 3522.800049,
+      "high": 3522.800049,
+      "low": 3522.800049,
+      "last": 3522.800049
     },
     "dollar": {
-      "open": 290700,
-      "high": 292460,
-      "low": 290700,
-      "last": 292460
+      "open": 293500,
+      "high": 293500,
+      "low": 293500,
+      "last": 293500
     }
   },
-  "iran_toman": 25279800,
-  "world_usd": 3553.850098,
-  "dollar_toman": 292460,
-  "last_checked": "2026-12-30T18:29:40.055322+03:30",
+  "iran_toman": 25258800,
+  "world_usd": 3522.800049,
+  "dollar_toman": 293500,
+  "last_checked": "2026-12-31T00:42:45.167180+03:30",
   "market_status": {
     "iran": {
-      "current_price": 25279800,
-      "last_attempt_at": "2026-12-30T18:29:40.055322+03:30",
-      "last_success_at": "2026-12-30T18:29:40.055322+03:30",
+      "current_price": 25258800,
+      "last_attempt_at": "2026-12-31T00:42:45.167180+03:30",
+      "last_success_at": "2026-12-31T00:42:45.167180+03:30",
       "error": null
     },
     "world": {
-      "current_price": 3553.850098,
-      "last_attempt_at": "2026-12-30T18:29:40.055322+03:30",
-      "last_success_at": "2026-12-30T18:29:40.055322+03:30",
+      "current_price": 3522.800049,
+      "last_attempt_at": "2026-12-31T00:42:45.167180+03:30",
+      "last_success_at": "2026-12-31T00:42:45.167180+03:30",
       "error": null
     },
     "dollar": {
-      "current_price": 292460,
-      "last_attempt_at": "2026-12-30T18:29:40.055322+03:30",
-      "last_success_at": "2026-12-30T18:29:40.055322+03:30",
+      "current_price": 293500,
+      "last_attempt_at": "2026-12-31T00:42:45.167180+03:30",
+      "last_success_at": "2026-12-31T00:42:45.167180+03:30",
       "error": null
     }
   }
