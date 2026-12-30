@@ -1,50 +1,50 @@
 {
   "price_toman": 25212400,
-  "checked_at": "2026-12-29T22:12:22.787226+03:30",
+  "checked_at": "2026-12-30T03:51:49.780849+03:30",
   "iran_price_toman": 26255100,
   "world_gold_usd": 4190.899902,
   "daily": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "iran": {
-      "open": 24704700,
-      "high": 25340000,
-      "low": 24704700,
+      "open": 25212400,
+      "high": 25212400,
+      "low": 25212400,
       "last": 25212400
     },
     "world": {
-      "open": 3609.949951,
-      "high": 3609.949951,
-      "low": 3549.02002,
-      "last": 3549.02002
+      "open": 3544.27002,
+      "high": 3544.27002,
+      "low": 3544.27002,
+      "last": 3544.27002
     },
     "dollar": {
-      "open": 289500,
-      "high": 290350,
-      "low": 286500,
-      "last": 290350
+      "open": 290700,
+      "high": 290700,
+      "low": 290700,
+      "last": 290700
     }
   },
   "iran_toman": 25212400,
-  "world_usd": 3549.02002,
-  "dollar_toman": 290350,
-  "last_checked": "2026-12-29T22:12:22.787226+03:30",
+  "world_usd": 3544.27002,
+  "dollar_toman": 290700,
+  "last_checked": "2026-12-30T03:51:49.780849+03:30",
   "market_status": {
     "iran": {
       "current_price": 25212400,
-      "last_attempt_at": "2026-12-29T22:12:22.787226+03:30",
-      "last_success_at": "2026-12-29T22:12:22.787226+03:30",
+      "last_attempt_at": "2026-12-30T03:51:49.780849+03:30",
+      "last_success_at": "2026-12-30T03:51:49.780849+03:30",
       "error": null
     },
     "world": {
-      "current_price": 3549.02002,
-      "last_attempt_at": "2026-12-29T22:12:22.787226+03:30",
-      "last_success_at": "2026-12-29T22:12:22.787226+03:30",
+      "current_price": 3544.27002,
+      "last_attempt_at": "2026-12-30T03:51:49.780849+03:30",
+      "last_success_at": "2026-12-30T03:51:49.780849+03:30",
       "error": null
     },
     "dollar": {
-      "current_price": 290350,
-      "last_attempt_at": "2026-12-29T22:12:22.787226+03:30",
-      "last_success_at": "2026-12-29T22:12:22.787226+03:30",
+      "current_price": 290700,
+      "last_attempt_at": "2026-12-30T03:51:49.780849+03:30",
+      "last_success_at": "2026-12-30T03:51:49.780849+03:30",
       "error": null
     }
   }
