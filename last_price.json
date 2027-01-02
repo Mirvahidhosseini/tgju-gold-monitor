@@ -1,15 +1,15 @@
 {
-  "price_toman": 24181200,
-  "checked_at": "2027-01-02T19:13:13.547143+03:30",
+  "price_toman": 24066000,
+  "checked_at": "2027-01-03T00:09:04.545515+03:30",
   "iran_price_toman": 26255100,
   "world_gold_usd": 4190.899902,
   "daily": {
-    "date": "2027-01-02",
+    "date": "2027-01-03",
     "iran": {
-      "open": 25330800,
-      "high": 25330800,
-      "low": 24181200,
-      "last": 24181200
+      "open": 24066000,
+      "high": 24066000,
+      "low": 24066000,
+      "last": 24066000
     },
     "world": {
       "open": 3577.629883,
@@ -18,33 +18,33 @@
       "last": 3577.629883
     },
     "dollar": {
-      "open": 294940,
-      "high": 294940,
+      "open": 293000,
+      "high": 293000,
       "low": 293000,
       "last": 293000
     }
   },
-  "iran_toman": 24181200,
+  "iran_toman": 24066000,
   "world_usd": 3577.629883,
   "dollar_toman": 293000,
-  "last_checked": "2027-01-02T19:13:13.547143+03:30",
+  "last_checked": "2027-01-03T00:09:04.545515+03:30",
   "market_status": {
     "iran": {
-      "current_price": 24181200,
-      "last_attempt_at": "2027-01-02T19:13:13.547143+03:30",
-      "last_success_at": "2027-01-02T19:13:13.547143+03:30",
+      "current_price": 24066000,
+      "last_attempt_at": "2027-01-03T00:09:04.545515+03:30",
+      "last_success_at": "2027-01-03T00:09:04.545515+03:30",
       "error": null
     },
     "world": {
       "current_price": 3577.629883,
-      "last_attempt_at": "2027-01-02T19:13:13.547143+03:30",
-      "last_success_at": "2027-01-02T19:13:13.547143+03:30",
+      "last_attempt_at": "2027-01-03T00:09:04.545515+03:30",
+      "last_success_at": "2027-01-03T00:09:04.545515+03:30",
       "error": null
     },
     "dollar": {
       "current_price": 293000,
-      "last_attempt_at": "2027-01-02T19:13:13.547143+03:30",
-      "last_success_at": "2027-01-02T19:13:13.547143+03:30",
+      "last_attempt_at": "2027-01-03T00:09:04.545515+03:30",
+      "last_success_at": "2027-01-03T00:09:04.545515+03:30",
       "error": null
     }
   }
